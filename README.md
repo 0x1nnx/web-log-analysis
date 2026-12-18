@@ -117,7 +117,7 @@ The PostgreSQL database contains an `http_logs` table with the following fields:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/web-log-analysis.git
+git clone https://github.com/0x1nnx/web-log-analysis.git
 cd web-log-analysis
 ```
 
