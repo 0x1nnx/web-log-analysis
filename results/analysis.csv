@@ -1,0 +1,8 @@
+ip_address,total_requests,failed_requests,sqli_attempts,scanning_attempts,risk_score,risk_level
+192.168.1.70/32,300,138,0,300,70,High
+192.168.1.50/32,300,300,0,0,50,High
+192.168.1.60/32,300,0,300,0,50,High
+192.168.1.11/32,272,0,0,0,20,Low
+192.168.1.12/32,239,0,0,0,20,Low
+192.168.1.10/32,226,0,0,0,20,Low
+192.168.1.13/32,263,0,0,0,20,Low

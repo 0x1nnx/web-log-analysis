@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Database backups
+*.sql
+*.dump
+*.backup
+
+# Archives
+*.zip
+*.tar
+*.gz
+
+# Logs
+*.log
+
+# Git
+.git
